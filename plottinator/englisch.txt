@@ -1,0 +1,950 @@
+Vinylfolie, glänzend⇒Vinyl, glossy
+Vinylfolie, matt⇒Vinyl, matte
+Vinylfolie, Glitzer⇒Vinyl, glitter
+Flexfolie (Textil)⇒Heat transfer vinyl
+Flockfolie⇒Flocked transfer vinyl
+Flexfolie, Glitzer⇒Heat transfer vinyl, glitter
+Kopierpapier 80 g⇒Copy paper 80 gsm
+Zeichenpapier 120 g⇒Drawing paper 120 gsm
+Tonpapier 130 g⇒Construction paper 130 gsm
+Fotokarton 220 g⇒Cardstock 220 gsm
+Fotokarton 300 g⇒Cardstock 300 gsm
+Strukturkarton⇒Textured cardstock
+Transparentpapier⇒Vellum
+Fotopapier⇒Photo paper
+Aufkleberpapier (Anschnitt)⇒Sticker paper (kiss cut)
+Aufkleberpapier (durchschneiden)⇒Sticker paper (cut through)
+Schablonenfolie⇒Stencil film
+Magnetfolie⇒Magnet sheet
+Moosgummi 2 mm⇒Craft foam 2 mm
+Stoff, verstärkt⇒Fabric, stabilized
+Strass-Schablone⇒Rhinestone template
+Tattoofolie⇒Tattoo paper
+Kreidefolie⇒Chalkboard vinyl
+Skizzenstift⇒Sketch pen
+Prägewerkzeug⇒Embossing tool
+Punktierwerkzeug⇒Stippling tool
+Ratschenmesser⇒Ratchet blade
+Tiefschnittmesser⇒Deep cut blade
+Kraft-Messer⇒Kraft blade
+Rotationsmesser⇒Rotary blade
+Stift⇒Pen
+Keine Matte⇒No mat
+12 × 12 Zoll (Cameo)⇒12 × 12 in (Cameo)
+12 × 24 Zoll (Cameo)⇒12 × 24 in (Cameo)
+8 × 12 Zoll (Portrait)⇒8 × 12 in (Portrait)
+15 × 15 Zoll (Plus)⇒15 × 15 in (Plus)
+24 × 24 Zoll (Pro)⇒24 × 24 in (Pro)
+8,5 × 12 Zoll (Portrait 4)⇒8.5 × 12 in (Portrait 4)
+{}: Unterstützung ist nicht bestätigt. Bitte nur mit Testschnitt beginnen.⇒{}: support is unconfirmed. Please start with a test cut only.
+Die Seite ist breiter als der Plotter ({} statt {} mm).⇒The page is wider than the cutter ({} instead of {} mm).
+Die Seite ist länger, als der Plotter am Stück schneidet ({} m).⇒The page is longer than the cutter can cut in one go ({} m).
+keine Füllung⇒no fill
+Bitte prüfen: Plotter eingeschaltet, Bluetooth-Taste am Plotter an, kein Handy oder anderes Programm verbunden. Danach noch einmal versuchen.⇒Please check: cutter switched on, Bluetooth button on the cutter lit, no phone or other program connected. Then try again.
+keine Antwort⇒no answer
+unbekannt⇒unknown
+bewegt⇒moving
+bereit⇒ready
+leer⇒empty
+nicht erkannt⇒not recognized
+{} hat nur einen Werkzeughalter, {} läuft in Halter 1.⇒{} has only one tool holder, {} will run in holder 1.
+{} stellt die Autoblade nicht selbst ein. Tiefe bitte von Hand wählen.⇒{} does not set the AutoBlade by itself. Please set the depth by hand.
+Die Autoblade gehört in Halter 1, sonst wird die Tiefe nicht eingestellt.⇒The AutoBlade belongs in holder 1, otherwise its depth is not set.
+{} gehört in Halter 2.⇒{} belongs in holder 2.
+{} passt nicht in {}.⇒{} does not fit {}.
+Druck {} wird auf {} begrenzt.⇒Force {} is limited to {}.
+Tempo {} wird auf {} begrenzt.⇒Speed {} is limited to {}.
+Verbindung getrennt⇒Disconnected
+Dieses Bluetooth-Gerät bietet den Schneide-Dienst nicht an.⇒This Bluetooth device does not offer the cutting service.
+Keine Bluetooth-Verbindung zum Plotter.⇒No Bluetooth connection to the cutter.
+Das Gerät antwortet nicht. Bitte aus- und wieder einschalten.⇒The device does not answer. Please switch it off and on again.
+Fertig.⇒Done.
+Halter {} ist leer, gebraucht wird: {}.⇒Holder {} is empty, needed: {}.
+USB-Fehler: {}⇒USB error: {}
+Zeitüberschreitung⇒Timed out
+Bluetooth-LE-Verbindung nicht möglich: {}⇒Bluetooth LE connection failed: {}
+Der Plotter ist über Bluetooth LE nicht erreichbar. Ist er eingeschaltet und mit keinem anderen Gerät verbunden?⇒The cutter cannot be reached via Bluetooth LE. Is it switched on and not connected to another device?
+Der Plotter ist über Bluetooth LE nicht erreichbar ({}).⇒The cutter cannot be reached via Bluetooth LE ({}).
+Verbinde über Bluetooth LE ...⇒Connecting via Bluetooth LE ...
+Verbinde über Bluetooth ...⇒Connecting via Bluetooth ...
+Der Plotter nimmt keine Daten an.⇒The cutter does not accept data.
+Abgebrochen⇒Cancelled
+Der Plotter antwortet nicht mehr. Kabel oder Bluetooth prüfen, Gerät aus- und einschalten.⇒The cutter stopped answering. Check cable or Bluetooth, switch the device off and on.
+In Halter {} steckt {}, eingestellt ist {}.⇒Holder {} contains {}, but {} is selected.
+Keine Zugriffsrechte auf den Plotter. Bitte das Gerät einmal aus- und wieder einstecken. Hilft das nicht, die mitgelieferte udev-Regel prüfen (siehe Hilfe).⇒No permission to access the cutter. Please unplug the device and plug it in again. If that does not help, check the supplied udev rule (see Help).
+Ein anderes Programm benutzt den Plotter gerade.⇒Another program is using the cutter.
+kein Material⇒no material
+Übertragung unterbrochen: {}⇒Transfer interrupted: {}
+Der Auftrag wurde angehalten, damit nichts doppelt geschnitten wird.⇒The job was stopped so that nothing is cut twice.
+Bitte Material laden ...⇒Please load material ...
+Plotter ist beschäftigt ...⇒Cutter is busy ...
+Verbunden: {}⇒Connected: {}
+Passermarken werden gesucht ...⇒Searching for registration marks ...
+Passermarken gefunden, es wird geschnitten ...⇒Registration marks found, cutting ...
+Klassisches Bluetooth: {}⇒Classic Bluetooth: {}
+Bluetooth LE: {}⇒Bluetooth LE: {}
+Verbindung verloren: {}⇒Connection lost: {}
+Der Plotter meldet sich nicht bereit ({}).⇒The cutter does not report ready ({}).
+Passermarken nicht gefunden. Liegt das Blatt richtig, und sind die Marken gut sichtbar?⇒Registration marks not found. Is the sheet placed correctly and are the marks clearly visible?
+Bluetooth ist auf diesem Rechner nicht verfügbar.⇒Bluetooth is not available on this computer.
+Der Plotter ist nicht erreichbar.⇒The cutter cannot be reached.
+Der Plotter antwortet nicht.⇒The cutter does not answer.
+Der Plotter lehnt die Verbindung ab.⇒The cutter refuses the connection.
+Der Plotter ist noch nicht gekoppelt.⇒The cutter is not paired yet.
+Der Plotter ist schon mit einem anderen Programm oder Gerät verbunden.⇒The cutter is already connected to another program or device.
+Rechteck⇒Rectangle
+Vieleck⇒Polygon
+Stern⇒Star
+Herz⇒Heart
+Blume⇒Flower
+Zahnrad⇒Gear
+Mond⇒Moon
+Tropfen⇒Drop
+Kreuz⇒Cross
+Pfeil⇒Arrow
+Sprechblase⇒Speech bubble
+Anhänger⇒Tag
+Wolke⇒Cloud
+Schneeflocke⇒Snowflake
+Spirale⇒Spiral
+Tortenstück⇒Pie slice
+Kontur⇒Outline
+Schraffur⇒Hatching
+Kreuzschraffur⇒Cross-hatching
+Konzentrisch⇒Concentric
+Wellen⇒Waves
+Zickzack⇒Zigzag
+Punkte⇒Dots
+Handgezeichnet⇒Hand-drawn
+Bogen⇒Arc
+Konisch (Becher)⇒Conical (cup)
+Bogen oben⇒Arc top
+Bogen unten⇒Arc bottom
+Bauch⇒Bulge
+Fliege⇒Bow tie
+Flagge⇒Flag
+Welle⇒Wave
+Fisch⇒Fish
+Ansteigend⇒Rising
+Trapez⇒Trapezoid
+Keil⇒Wedge
+Fischauge⇒Fisheye
+Wirbel⇒Twirl
+Kante⇒Edge
+Eckenrundung⇒Corner rounding
+Ecken⇒Corners
+Zacken⇒Points
+Innenradius⇒Inner radius
+Spitze⇒Tip
+Blätter⇒Petals
+Tiefe⇒Depth
+Zähne⇒Teeth
+Zahntiefe⇒Tooth depth
+Loch⇒Hole
+Innenkreis⇒Inner circle
+Dicke⇒Thickness
+Kopf⇒Head
+Zipfel⇒Tail
+Ecke⇒Corner
+Einschnitt⇒Notch
+Windungen⇒Turns
+Winkel⇒Angle
+Versetzt⇒Staggered
+Briefmarke⇒Postage stamp
+Dieses Format ist nicht offengelegt und kann nicht gelesen werden.⇒This format is not publicly documented and cannot be read.
+Bitte das Motiv im Ursprungsprogramm als SVG oder PDF speichern.⇒Please save the design as SVG or PDF in the original program.
+Unbekanntes Dateiformat: {}⇒Unknown file format: {}
+Die Datei enthält keine lesbaren Formen.⇒The file contains no readable shapes.
+{} konnte die Datei nicht umwandeln:⇒{} could not convert the file:
+Binäres DXF wird nicht unterstützt. Bitte als ASCII-DXF speichern.⇒Binary DXF is not supported. Please save as ASCII DXF.
+Die DXF-Datei enthält keine lesbaren Formen.⇒The DXF file contains no readable shapes.
+Stickdatei konnte nicht gelesen werden.⇒The embroidery file could not be read.
+Die Stickdatei enthält keine Stiche.⇒The embroidery file contains no stitches.
+Keine Linien gefunden.⇒No lines found.
+Stift {}⇒Pen {}
+Für CorelDRAW-Dateien wird Inkscape benötigt. Bitte das Paket „inkscape“ installieren.⇒CorelDRAW files require Inkscape. Please install the package "inkscape".
+Für PDF- und AI-Dateien wird das Paket „poppler-utils“ benötigt.⇒PDF and AI files require the package "poppler-utils".
+Für EPS- und PostScript-Dateien wird das Paket „ghostscript“ benötigt.⇒EPS and PostScript files require the package "ghostscript".
+Form⇒Shape
+Garn {}⇒Thread {}
+Beschädigte DXF-Datei (Zeile {}).⇒Damaged DXF file (line {}).
+Diese Seite gibt es nicht.⇒This page does not exist.
+Gruppe⇒Group
+Graustufen⇒Grayscale
+Zum Nachzeichnen wird das Paket „potrace“ benötigt.⇒Tracing requires the package "potrace".
+Negativ⇒Negative
+Schärfen⇒Sharpen
+Weichzeichnen⇒Blur
+Strich: Einfach⇒Stroke: Simple
+Strich: Kräftig⇒Stroke: Bold
+Strich: Roman⇒Stroke: Roman
+Strich: Antiqua⇒Stroke: Serif
+Strich: Antiqua kursiv⇒Stroke: Serif italic
+Strich: Handschrift⇒Stroke: Script
+Strich: Handschrift kräftig⇒Stroke: Script bold
+Strich: Kursiv⇒Stroke: Cursive
+Strich: Gotisch⇒Stroke: Blackletter
+Meine Schrift⇒My font
+Schrift⇒Font
+Anderer Plotter (HPGL)⇒Other cutter (HPGL)
+Wie Matte⇒Same as mat
+Rolle 30 cm × 3 m⇒Roll 30 cm × 3 m
+Benutzerdefiniert⇒Custom
+Keine Plottinator-Datei⇒Not a Plottinator file
+Bild⇒Image
+Ebene {}⇒Layer {}
+Streifen⇒Stripes
+Karo⇒Gingham
+Gitter⇒Grid
+Schachbrett⇒Checkerboard
+Sterne⇒Stars
+Zeichnen⇒Draw
+Magnetspur⇒Magnetic trace
+Radieren⇒Erase
+Freies Verzerren⇒Free distort
+Bitte zuerst ein Objekt auswählen, dann das Verzerrungsnetz ziehen.⇒Please select an object first, then drag the distortion mesh.
+Hilfslinie⇒Guide
+Freihand⇒Freehand
+Die Magnetspur braucht ein Bild auf der Seite.⇒The magnetic trace needs an image on the page.
+Kurve⇒Curve
+Text muss zuerst in einen Pfad umgewandelt werden (Strg+Umschalt+P).⇒Text must be converted to a path first (Ctrl+Shift+P).
+Zerschneiden⇒Slice
+Drehen um {}°⇒Rotate by {}°
+Verschieben⇒Move
+Umformen⇒Transform
+Punkt verschieben⇒Move point
+Punkte bearbeiten⇒Edit points
+Griff ziehen⇒Drag handle
+Punkt einfügen⇒Insert point
+Verschieben um {} / {} mm⇒Move by {} / {} mm
+Linie⇒Line
+Strassstein⇒Rhinestone
+Länge {} mm, Winkel {}°⇒Length {} mm, angle {}°
+Strass⇒Rhinestones
+Eigenschaften übertragen⇒Transfer properties
+Versatz⇒Offset
+Schatten⇒Shadow
+Entgitterlinien⇒Weed lines
+Zierkante⇒Fancy edge
+Ecken runden⇒Round corners
+Vereinfachen⇒Simplify
+Glätten⇒Smooth
+Perspektive⇒Perspective
+Skizze⇒Sketch
+Klappkarte⇒Pop-up card
+Matrixkopie⇒Grid copy
+Kreiskopie⇒Circle copy
+Kopien auf Pfad⇒Copy on path
+Spiegelkopie⇒Mirror copy
+Kacheln⇒Tiles
+Serientext⇒Serial text
+Kontur mit Abstand nach außen oder innen⇒Outline at a distance, outward or inward
+Schlagschatten für mehrfarbige Folien⇒Drop shadow for multi-colour vinyl
+Rahmen und Hilfsschnitte zum leichten Abziehen⇒Frame and helper cuts for easy weeding
+Linie in Striche und Stege zerlegen⇒Split a line into dashes and bridges
+Kante mit Wellen, Zacken oder Bögen⇒Edge with waves, points or scallops
+Alle Ecken mit einem Radius versehen⇒Give every corner a radius
+Überflüssige Punkte entfernen⇒Remove unnecessary points
+Unruhige Linien beruhigen⇒Calm down shaky lines
+Objekte und Text in Form bringen⇒Bend objects and text into shape
+Über die vier Ecken neigen⇒Tilt using the four corners
+Flächen für Stifte und Prägewerkzeuge füllen⇒Fill areas for pens and embossing tools
+Steine auf Kanten und Flächen verteilen⇒Spread stones along edges and areas
+Puzzleteile aus Fläche oder Bild⇒Puzzle pieces from an area or image
+Motiv, das aus der Karte aufsteht⇒A design that stands up from the card
+Reihen und Spalten, auf Wunsch blattfüllend⇒Rows and columns, filling the sheet if you like
+Kopien im Kreis⇒Copies in a circle
+Motiv entlang des zuletzt gewählten Pfads⇒Design along the path selected last
+Gespiegelte Kopie daneben⇒Mirrored copy next to it
+Großes Motiv auf mehrere Bögen teilen⇒Split a large design across several sheets
+Nummern oder CSV-Daten in Kopien einsetzen⇒Insert numbers or CSV data into copies
+{}.⇒{}.
+Strass {} ({} Stück)⇒Rhinestones {} ({} pcs)
+Bitte zuerst das Motiv, dann den Pfad auswählen.⇒Please select the design first, then the path.
+Die Kacheln sind kleiner als die Überlappung.⇒The tiles are smaller than the overlap.
+Das Textfeld braucht einen Platzhalter, zum Beispiel „Nr. {nr}“ oder „{Name}“ mit CSV-Datei.⇒The text needs a placeholder, for example "No. {nr}", or "{Name}" with a CSV file.
+Verschweißt⇒Welded
+Verbundpfad⇒Compound path
+Puzzle-Umriss⇒Puzzle outline
+Puzzle-Schnitte⇒Puzzle cuts
+Abstand (mm)⇒Distance (mm)
+Innenkonturen behalten⇒Keep inner contours
+Alle Formen gemeinsam⇒All shapes together
+Länge (mm)⇒Length (mm)
+Richtung (°)⇒Direction (°)
+Verbreitern (mm)⇒Widen (mm)
+Als Block verbinden⇒Connect as a block
+Farbe⇒Colour
+Rand (mm)⇒Margin (mm)
+Waagrechte Linien⇒Horizontal lines
+Senkrechte Linien⇒Vertical lines
+Abstand zum Motiv (mm)⇒Distance to design (mm)
+Schnitt (mm)⇒Cut (mm)
+Steg (mm)⇒Bridge (mm)
+Art⇒Type
+Höhe (mm)⇒Height (mm)
+Radius (mm)⇒Radius (mm)
+Toleranz (mm)⇒Tolerance (mm)
+Stärke⇒Strength
+Stärke (%)⇒Strength (%)
+Trapez (%)⇒Trapezoid (%)
+Oben schmaler (%)⇒Narrower at top (%)
+Unten schmaler (%)⇒Narrower at bottom (%)
+Links kürzer (%)⇒Shorter on left (%)
+Rechts kürzer (%)⇒Shorter on right (%)
+Linienabstand (mm)⇒Line spacing (mm)
+Winkel (°)⇒Angle (°)
+Kontur mitzeichnen⇒Draw outline too
+Zufall⇒Random seed
+Steingröße⇒Stone size
+Eigene Größe (mm)⇒Custom size (mm)
+Verteilung⇒Distribution
+Loch größer als Stein (mm)⇒Hole larger than stone (mm)
+Vorlage ersetzen⇒Replace original
+Spalten⇒Columns
+Reihen⇒Rows
+Zapfengröße⇒Tab size
+Unregelmäßigkeit⇒Irregularity
+Variante⇒Variant
+Umriss der Form verwenden⇒Use the shape's outline
+Abstand zur Rückwand (mm)⇒Distance to back (mm)
+Stegbreite (mm)⇒Tab width (mm)
+Falz: Schnitt (mm)⇒Fold: cut (mm)
+Falz: Steg (mm)⇒Fold: bridge (mm)
+Abstand waagrecht (mm)⇒Horizontal gap (mm)
+Abstand senkrecht (mm)⇒Vertical gap (mm)
+Blatt füllen⇒Fill sheet
+Rand beim Füllen (mm)⇒Margin when filling (mm)
+Anzahl⇒Count
+Bogen (°)⇒Sweep (°)
+Mitdrehen⇒Rotate along
+Seite⇒Page
+Kachelbreite (mm, 0 = Seite)⇒Tile width (mm, 0 = page)
+Kachelhöhe (mm, 0 = Seite)⇒Tile height (mm, 0 = page)
+Überlappung (mm)⇒Overlap (mm)
+Startnummer⇒Start number
+Stellen⇒Digits
+CSV-Datei⇒CSV file
+rund⇒round
+spitz⇒sharp
+rechts⇒right
+links⇒left
+oben⇒top
+unten⇒bottom
+Schnittmenge⇒Intersect
+Raster⇒Grid
+Schnitt⇒Cut
+Falz⇒Fold
+Kachel {}⇒Tile {}
+Eigene⇒Custom
+Farbe wählen⇒Choose colour
+CSV wählen⇒Choose CSV
+Schwarz-Weiß⇒Black and white
+Nach Farben⇒By colours
+Eine Farbe⇒One colour
+Transparenz (Umriss)⇒Transparency (outline)
+Gerät und Matte⇒Machine and mat
+Plotter⇒Cutter
+Matte⇒Mat
+Querformat⇒Landscape
+Größe⇒Size
+Breite (mm)⇒Width (mm)
+Randlinie (mm)⇒Margin line (mm)
+Drucken und Schneiden⇒Print and cut
+Passermarken⇒Registration marks
+Randabstand (mm)⇒Edge distance (mm)
+Raster und Einrasten⇒Grid and snapping
+Rasterweite (mm)⇒Grid spacing (mm)
+Hilfslinien⇒Guides
+Füllung und Linie⇒Fill and line
+Füllung⇒Fill
+Farben⇒Colours
+Muster⇒Pattern
+Mustergröße (mm)⇒Pattern size (mm)
+Deckkraft⇒Opacity
+Stärke (mm)⇒Thickness (mm)
+Strichart⇒Line style
+Beim Schneiden⇒When cutting
+Text eingeben⇒Enter text
+Größe (pt)⇒Size (pt)
+Ausrichtung⇒Alignment
+Zeichenabstand (mm)⇒Letter spacing (mm)
+Zeilenabstand (%)⇒Line spacing (%)
+Text auf Pfad⇒Text on path
+Seite wechseln⇒Switch side
+Verschieben (mm)⇒Shift (mm)
+Eigene Schrift bauen⇒Build your own font
+Zeichen zuweisen⇒Assign character
+Eigene Schrift⇒Your own font
+Name der Schrift:⇒Font name:
+Anordnen⇒Arrange
+Lage und Größe⇒Position and size
+Seitenverhältnis behalten⇒Keep proportions
+Skalieren (%)⇒Scale (%)
+Drehen (°)⇒Rotate (°)
+Neigen (°)⇒Skew (°)
+Ausrichten⇒Align
+Reihenfolge und Verbund⇒Order and grouping
+Verschachteln⇒Nesting
+Drehung⇒Rotation
+Skalieren⇒Scale
+Drehen⇒Rotate
+Neigen⇒Skew
+Formen verändern⇒Modify shapes
+Formen verrechnen⇒Combine shapes
+Umwandeln⇒Convert
+Flexform⇒Flexible shape
+Radierer⇒Eraser
+Effekte⇒Effects
+Vorschau⇒Preview
+Anwenden⇒Apply
+Nachzeichnen⇒Trace
+Erkennung⇒Detection
+Umkehren⇒Invert
+Nur Außenkante⇒Outer edge only
+Farben lückenlos übereinander⇒Stack colours without gaps
+Hintergrund weglassen⇒Leave out background
+Bild bearbeiten⇒Edit image
+Foto der Matte⇒Photo of the mat
+Ecken der Schneidfläche markieren⇒Mark the corners of the cutting area
+Ebenen und Objekte⇒Layers and objects
+Ebene⇒Layer
+Name:⇒Name:
+Objekt⇒Object
+Neue Ebene⇒New layer
+Ebene löschen⇒Delete layer
+Ebene verschieben⇒Move layer
+Sperren⇒Lock
+Ebene wechseln⇒Change layer
+Bibliothek⇒Library
+Suchen⇒Search
+Ordner⇒Folder
+Aus⇒Off
+3 Marken⇒3 marks
+4 Marken⇒4 marks
+Seite zuerst drucken, dann das Blatt auf die Matte legen und schneiden. Vier Marken lesen nur Cameo 5 Alpha und Cameo Pro MK-II.⇒Print the page first, then place the sheet on the mat and cut. Only Cameo 5 Alpha and Cameo Pro MK-II read four marks.
+Raster zeigen⇒Show grid
+Am Raster einrasten⇒Snap to grid
+An Objekten einrasten⇒Snap to objects
+Hilfslinien löschen⇒Delete guides
+Hilfslinien aus den Linealen ziehen. Zum Löschen zurückschieben.⇒Drag guides out of the rulers. Drag them back to delete them.
+Materialnutzung: {} % der Seite, belegte Länge {} mm⇒Material use: {} % of the page, used length {} mm
+Keine⇒None
+Verlauf linear⇒Linear gradient
+Verlauf radial⇒Radial gradient
+Eigenes Muster …⇒Custom pattern …
+Durchgezogen⇒Solid
+Gestrichelt⇒Dashed
+Kurz gestrichelt⇒Short dashes
+Perforation 5/0,5⇒Perforation 5/0.5
+Gestrichelte Linien werden auch gestrichelt geschnitten.⇒Dashed lines are also cut as dashes.
+Alle Linien schneiden⇒Cut all lines
+Nicht schneiden⇒Do not cut
+Gleiche Linienfarbe auswählen⇒Select same line colour
+Gleiche Füllung auswählen⇒Select same fill
+Als Vorgabe für neue Formen⇒Use as default for new shapes
+Neue Formen erhalten jetzt dieses Aussehen.⇒New shapes now get this look.
+Fett⇒Bold
+Kursiv⇒Italic
+Links⇒Left
+Mitte⇒Center
+Rechts⇒Right
+Schriften mit „Strich:“ bestehen aus einer einzigen Linie, ideal für Stifte.⇒Fonts starting with "Stroke:" are made of a single line, ideal for pens.
+Zeichentabelle …⇒Character map …
+Schriftdatei laden …⇒Load font file …
+An gewählten Pfad binden⇒Attach to selected path
+Vom Pfad lösen⇒Detach from path
+Form auswählen, Zeichen zuweisen, am Ende als TTF speichern.⇒Select a shape, assign a character, finally save as TTF.
+Zeichen⇒Character
+Als TTF speichern …⇒Save as TTF …
+Bitte Text und Pfad zusammen auswählen.⇒Please select text and path together.
+Zeichentabelle: {}⇒Character map: {}
+Klick fügt das Zeichen in den Text ein. Sonderformen vieler Zierschriften liegen am Ende der Liste.⇒Click to insert the character into the text. Special forms of many decorative fonts are at the end of the list.
+Schrift laden⇒Load font
+Schriften (*.ttf *.otf)⇒Fonts (*.ttf *.otf)
+Bitte ein Zeichen eintragen und eine geschlossene Form auswählen.⇒Please enter a character and select a closed shape.
+Es sind noch keine Zeichen zugewiesen.⇒No characters have been assigned yet.
+Schrift speichern⇒Save font
+Schrift gespeichert.⇒Font saved.
+Zugewiesen: {}⇒Assigned: {}
+noch nichts⇒nothing yet
+Links (mm)⇒Left (mm)
+Oben (mm)⇒Top (mm)
+Auf der Seite zentrieren⇒Center on page
+Platz sparend anordnen⇒Arrange to save space
+Ordnet die Auswahl oder alle Objekte an. Was nicht mehr passt, kommt auf weitere Bögen rechts neben der Seite.⇒Arranges the selection or all objects. Whatever no longer fits goes onto further sheets to the right of the page.
+In Pfad umwandeln⇒Convert to path
+Getrennte Teile auseinandernehmen⇒Break into separate parts
+Linienstärke in Fläche umwandeln⇒Convert line width to area
+Offene Linien verbinden⇒Join open lines
+Bild mit Form freistellen⇒Crop image with shape
+Pfad öffnen oder schließen⇒Open or close path
+Werkzeug „Punkte“ wählen. Doppelklick auf eine Linie setzt einen neuen Punkt, Umschalt bricht verbundene Griffe.⇒Choose the point tool. Double-click a line to add a point, Shift breaks linked handles.
+Bitte zuerst eine Form oder einen Text auswählen.⇒Please select a shape or text first.
+Bild auswählen, Vorschau einstellen, nachzeichnen.⇒Select an image, adjust the preview, trace.
+Verfahren⇒Method
+Schwelle⇒Threshold
+Beleuchtung ausgleichen⇒Even out lighting
+Rauschen glätten⇒Smooth noise
+Farbtoleranz⇒Colour tolerance
+Flecken bis (px)⇒Ignore specks up to (px)
+Kurvenglätte⇒Curve smoothness
+Nachzeichnen und freistellen⇒Trace and cut out
+Keiner⇒None
+Helligkeit⇒Brightness
+Kontrast⇒Contrast
+Sättigung⇒Saturation
+Auf Bild anwenden⇒Apply to image
+Lädt ein Foto deiner Matte mit aufgelegtem Material und entzerrt es über die vier Ecken der Schneidfläche.⇒Loads a photo of your mat with material on it and straightens it using the four corners of the cutting area.
+Mattenfoto laden …⇒Load mat photo …
+Kein Bild ausgewählt.⇒No image selected.
+Nichts erkannt. Schwelle oder Verfahren ändern.⇒Nothing detected. Change threshold or method.
+Mattenfoto⇒Mat photo
+Bilder (*.png *.jpg *.jpeg *.webp *.tif)⇒Images (*.png *.jpg *.jpeg *.webp *.tif)
+Die Punkte 1 bis 4 auf die Ecken der bedruckten Schneidfläche ziehen: oben links, oben rechts, unten rechts, unten links.⇒Drag points 1 to 4 onto the corners of the printed cutting area: top left, top right, bottom right, bottom left.
+Häkchen: sichtbar. Doppelklick: umbenennen. Oben liegt vorn.⇒Tick: visible. Double-click: rename. Top of the list is in front.
+Sichtbarkeit⇒Visibility
+Umbenennen⇒Rename
+Alle⇒All
+Auswahl in Bibliothek legen⇒Add selection to library
+Eintrag löschen⇒Delete entry
+Doppelklick setzt den Entwurf auf die Seite.⇒Double-click places the design on the page.
+Bitte zuerst etwas auswählen.⇒Please select something first.
+Linienfarbe⇒Line colour
+Schnittart⇒Cut type
+Zuweisen⇒Assign
+Diese Schriftdatei ist nicht lesbar.⇒This font file cannot be read.
+Waagrecht⇒Horizontal
+Spiegelt die Auswahl von links nach rechts.⇒Mirrors the selection left to right.
+Senkrecht⇒Vertical
+Spiegelt die Auswahl von oben nach unten.⇒Mirrors the selection top to bottom.
+Links ausrichten⇒Align left
+Linke Kanten auf eine Linie.⇒Left edges on one line.
+Waagrecht mittig⇒Center horizontally
+Mitten übereinander.⇒Centers above each other.
+Rechts ausrichten⇒Align right
+Rechte Kanten auf eine Linie.⇒Right edges on one line.
+Waagrecht verteilen⇒Distribute horizontally
+Gleiche Abstände nebeneinander, ab drei Objekten.⇒Equal gaps side by side, from three objects.
+Oben ausrichten⇒Align top
+Obere Kanten auf eine Linie.⇒Top edges on one line.
+Senkrecht mittig⇒Center vertically
+Mitten nebeneinander.⇒Centers side by side.
+Unten ausrichten⇒Align bottom
+Untere Kanten auf eine Linie.⇒Bottom edges on one line.
+Senkrecht verteilen⇒Distribute vertically
+Gleiche Abstände untereinander, ab drei Objekten.⇒Equal gaps from top to bottom, from three objects.
+Vorn⇒Front
+Auswahl vor alle anderen Objekte legen.⇒Put the selection in front of all other objects.
+Hinten⇒Back
+Auswahl hinter alle anderen Objekte legen.⇒Put the selection behind all other objects.
+Verbund⇒Compound
+Fasst Formen zu einem Pfad zusammen, innen liegende werden Löcher.⇒Combines shapes into one path, inner ones become holes.
+Mehrere Objekte zu einem zusammenfassen.⇒Combine several objects into one.
+Auflösen⇒Ungroup
+Gruppe wieder trennen.⇒Split the group again.
+Lösen⇒Release
+Trennt einen Verbundpfad in einzelne Formen.⇒Splits a compound path into single shapes.
+Nicht drehen⇒Do not rotate
+Verschweißen⇒Weld
+Verbindet alle Formen zu einer.⇒Joins all shapes into one.
+Abziehen⇒Subtract
+Stanzt die oberen Formen aus der untersten aus.⇒Punches the upper shapes out of the lowest one.
+Behält nur die gemeinsame Fläche.⇒Keeps only the shared area.
+Zuschneiden⇒Crop
+Behält nur Bereiche, in denen sich Formen überlappen.⇒Keeps only areas where shapes overlap.
+Zerteilen⇒Divide
+Zerlegt alles in seine Teilflächen.⇒Splits everything into its partial areas.
+Alle abziehen⇒Subtract all
+Jede Form stanzt alles darunter aus.⇒Every shape punches out everything below it.
+Macht aus dem Punkt eine spitze Ecke.⇒Turns the point into a sharp corner.
+Glatt⇒Smooth
+Führt die Linie rund durch den Punkt.⇒Leads the line smoothly through the point.
+Gerade⇒Straight
+Macht das folgende Linienstück gerade.⇒Makes the following segment straight.
+Einfügen⇒Paste
+Punkt +⇒Insert
+Setzt einen Punkt in die Mitte des folgenden Stücks.⇒Adds a point in the middle of the following segment.
+Löschen⇒Delete
+Entfernt die gewählten Punkte.⇒Removes the selected points.
+Auftrennen⇒Break
+Trennt die Linie an diesem Punkt.⇒Splits the line at this point.
+Eine frisch gezeichnete Form auswählen, um Zacken, Rundung oder Tiefe zu ändern.⇒Select a freshly drawn shape to change its points, rounding or depth.
+Freigestellt⇒Cut out
+Mattenfoto liegt gesperrt im Hintergrund. Über „Ebenen“ entsperren oder löschen.⇒The mat photo is locked in the background. Unlock or delete it under "Layers".
+Übernehmen⇒Apply
+Abbrechen⇒Cancel
+Neu⇒New
+Ebene nach oben⇒Layer up
+Legt die Ebene weiter nach vorn.⇒Moves the layer further to the front.
+Ebene nach unten⇒Layer down
+Legt die Ebene weiter nach hinten.⇒Moves the layer further to the back.
+Auswahl hierher⇒Selection here
+Objekt sperren⇒Lock object
+Alles entsperren⇒Unlock all
+Mit der Ebene werden {} Objekte gelöscht. Fortfahren?⇒Deleting this layer also deletes {} objects. Continue?
+Neuer Ordner⇒New folder
+„{}“ gibt es schon. Ersetzen?⇒"{}" already exists. Replace it?
+„{}“ endgültig aus der Bibliothek löschen?⇒Permanently delete "{}" from the library?
+Linienstärke⇒Line width
+Musterbild wählen⇒Choose pattern image
+Bilder (*.png *.jpg *.jpeg)⇒Images (*.png *.jpg *.jpeg)
+Ändert die Größe um diesen Prozentwert.⇒Changes the size by this percentage.
+Dreht die Auswahl gegen den Uhrzeigersinn.⇒Rotates the selection counterclockwise.
+Stellt die Auswahl schräg.⇒Slants the selection.
+{} hat keine Einstellungen.⇒{} has no settings.
+Mit diesen Werten bleibt nichts übrig.⇒Nothing is left with these values.
+{} Pfade⇒{} paths
+Farbe {}⇒Colour {}
+Nachzeichnung⇒Trace
+{} Steine⇒{} stones
+Nicht möglich: {}⇒Not possible: {}
+Einfach: alles gleich⇒Simple: all the same
+Nach Linienfarbe⇒By line colour
+Nach Füllfarbe⇒By fill colour
+Nach Ebene⇒By layer
+Schneiden⇒Cut
+Was wird wie geschnitten?⇒What is cut how?
+Material und Werkzeug⇒Material and tool
+Strecke für Strecke (Ecken einzeln)⇒Segment by segment (separate corners)
+Auftrag⇒Job
+Nur Auswahl⇒Selection only
+Innen vor außen⇒Inside before outside
+Spiegeln (Flex- und Flockfolie)⇒Mirror (heat transfer vinyl)
+An Ecken anheben⇒Lift at corners
+Material vorher einziehen (Rollen)⇒Feed material first (rolls)
+Danach weiterschieben statt zurückfahren⇒Feed onward afterwards instead of returning
+Dieses Silhouette-Gerät ist noch nicht bekannt. Welches Modell ist es?⇒This Silhouette device is not known yet. Which model is it?
+Adresse des Plotters (AA:BB:CC:DD:EE:FF):⇒Address of the cutter (AA:BB:CC:DD:EE:FF):
+Eigenes Material⇒Custom material
+Testschnitt⇒Test cut
+Schneiden: {}⇒Cutting: {}
+Testschnitt: {}⇒Test cut: {}
+Plotter: {} ({})⇒Cutter: {} ({})
+Ist die Matte geladen und das Messer eingesetzt?⇒Is the mat loaded and the blade inserted?
+Jetzt schneiden⇒Cut now
+Schneiddatei speichern⇒Save cutting file
+HPGL (*.plt);;GPGL für Silhouette-Geräte (*.gpgl)⇒HPGL (*.plt);;GPGL for Silhouette devices (*.gpgl)
+Schneiddatei gespeichert.⇒Cutting file saved.
+Schließen⇒Close
+Halter 1⇒Holder 1
+Halter 2⇒Holder 2
+Werkzeug⇒Tool
+Druck⇒Force
+Tempo⇒Speed
+Messertiefe⇒Blade depth
+Durchgänge⇒Passes
+Überschnitt (mm)⇒Overcut (mm)
+Als eigenes Material speichern …⇒Save as custom material …
+Als Datei speichern (HPGL, GPGL) …⇒Save as file (HPGL, GPGL) …
+Plotter werden gesucht ...⇒Searching for cutters ...
+{}: {} mm breit, Druck bis {}, Tempo bis {}, {}⇒{}: {} mm wide, force up to {}, speed up to {}, {}
+Modell:⇒Model:
+Nichts zu schneiden. Objekte brauchen eine Schnittlinie auf der Seite.⇒Nothing to cut. Objects need a cut line on the page.
+{}<br>{}⇒{}<br>{}
+Schnittlänge {} m, geschätzt {} min {} s⇒Cut length {} m, estimated {} min {} s
+<b>Achtung:</b> Teile liegen außerhalb der Seite und werden dort nicht geschnitten.⇒<b>Note:</b> Some parts lie outside the page and will not be cut there.
+Alle Linien liegen außerhalb des Schneidbereichs.⇒All lines lie outside the cutting area.
+Der Plotter meldet sich als {}, eingestellt ist {}.⇒The cutter reports as {}, but {} is selected.
+{} liest nur drei Passermarken. Die vierte wird nicht beachtet.⇒{} reads only three registration marks. The fourth is ignored.
+Teile liegen außerhalb des Schneidbereichs und fehlen.⇒Some parts lie outside the cutting area and will be missing.
+Verbinde ...⇒Connecting ...
+Fertig geschnitten. Die Matte kann heraus.⇒Finished cutting. You can take out the mat.
+Weiter⇒Continue
+Pause. Der Plotter beendet noch die laufenden Linien.⇒Paused. The cutter still finishes the current lines.
+Weiter ...⇒Continuing ...
+Wird abgebrochen ...⇒Cancelling ...
+Bluetooth-Adresse …⇒Bluetooth address …
+Zweite Aktion⇒Second action
+Entfernen⇒Remove
+Kein Plotter gefunden⇒No cutter found
+{} Plotter gefunden.⇒{} cutter(s) found.
+Kein Plotter gefunden. Kabel, Strom und Einschalter prüfen.⇒No cutter found. Check cable, power and switch.
+zwei Halter⇒two holders
+ein Halter⇒one holder
+Es ist kein Plotter verbunden.⇒No cutter is connected.
+Gerät einschalten, USB-Kabel einstecken und auf „Suchen“ klicken. Zum Ausprobieren ohne Gerät gibt es die Simulation.⇒Switch on the device, plug in the USB cable and click "Search". To try things out without a device, use the simulation.
+{} in Halter {}: Druck {}, Tempo {}, {}×⇒{} in holder {}: force {}, speed {}, {}×
+Alle Linien⇒All lines
+Bitte beachten:⇒Please note:
+Verbindung gestört: {}⇒Connection problem: {}
+Nicht geschnitten: {}⇒Not cut: {}
+Unbekanntes Modell ({})⇒Unknown model ({})
+Wie fest das Messer aufdrückt. Lieber niedrig beginnen und steigern.⇒How hard the blade presses. Better start low and increase.
+Langsamer schneidet feine Details sauberer.⇒Slower cuts fine details more cleanly.
+Wie weit das Messer herausschaut. Wirkt nur beim Autoblade.⇒How far the blade sticks out. Only affects the AutoBlade.
+So oft wird jede Linie geschnitten. Hilft bei dickem Material.⇒How often each line is cut. Helps with thick material.
+Schneidet etwas über den Startpunkt hinaus, damit sich Ecken sauber lösen.⇒Cuts slightly past the start point so that corners come off cleanly.
+In welchem Werkzeughalter das Werkzeug steckt.⇒Which tool holder the tool sits in.
+Welches Messer oder welcher Stift eingesetzt ist.⇒Which blade or pen is inserted.
+Setzt passende Startwerte. Immer mit einem Testschnitt prüfen.⇒Sets suitable starting values. Always check with a test cut.
+Druckt Marken, an denen der Plotter das Motiv erkennt.⇒Prints marks that let the cutter find the design.
+Zeigt eine Hilfslinie mit diesem Abstand zum Seitenrand.⇒Shows a guide line at this distance from the page edge.
+Größe der Schneidematte.⇒Size of the cutting mat.
+Bestimmt die Schneidbreite.⇒Determines the cutting width.
+Ab welcher Helligkeit etwas als Motiv gilt.⇒The brightness at which something counts as part of the design.
+Hilft bei Fotos mit Schatten oder ungleichem Licht.⇒Helps with photos that have shadows or uneven light.
+Beruhigt körnige oder stark verkleinerte Bilder.⇒Calms grainy or heavily reduced images.
+Kleinere Punkte werden ignoriert.⇒Smaller dots are ignored.
+Höher ergibt rundere Linien.⇒Higher gives rounder lines.
+Wie stark eine Farbe abweichen darf.⇒How much a colour may differ.
+Schwarz-Weiß für Logos, Farben für mehrfarbige Motive.⇒Black and white for logos, colours for multi-colour designs.
+Anzahl oder Auswahl der Farben.⇒Number or choice of colours.
+Abstand zwischen den Buchstaben.⇒Distance between letters.
+Abstand zwischen den Zeilen.⇒Distance between lines.
+In welchen Schritten Objekte gedreht werden dürfen.⇒In which steps objects may be rotated.
+Abstand der Rasterlinien.⇒Distance between grid lines.
+Niedriger macht das Objekt durchsichtiger.⇒Lower makes the object more transparent.
+Auswählen⇒Select
+Objekte anklicken, verschieben, vergrößern und drehen.⇒Click, move, resize and rotate objects.
+Einzelne Punkte und Kurvengriffe einer Form verschieben.⇒Move single points and curve handles of a shape.
+Objekte mit einer frei gezogenen Schlinge auswählen.⇒Select objects by drawing a loop around them.
+Gerade Linie ziehen. Umschalt rastet in 15°-Schritten ein.⇒Drag a straight line. Shift snaps in 15° steps.
+Kurven⇒Curves
+Klicken setzt Ecken, Ziehen biegt die Linie. Enter beendet.⇒Click sets corners, drag bends the line. Enter finishes.
+Zeichnen wie mit einem Stift.⇒Draw as if with a pen.
+Freihand geglättet⇒Smooth freehand
+Zeichnen, und zittrige Linien werden automatisch weich.⇒Draw, and shaky lines become smooth automatically.
+Rechteck aufziehen. Umschalt ergibt ein Quadrat.⇒Drag a rectangle. Shift gives a square.
+Ellipse aufziehen. Umschalt ergibt einen Kreis.⇒Drag an ellipse. Shift gives a circle.
+Formen⇒Shapes
+Sterne, Herzen, Zahnräder und mehr. Form wählen, dann aufziehen.⇒Stars, hearts, gears and more. Choose a shape, then drag.
+Klicken und schreiben. Klick auf eine Linie: Der Text folgt ihr.⇒Click and type. Click on a line and the text follows it.
+Teile von Formen wegradieren. Die Breite steht rechts unter „Formen“.⇒Erase parts of shapes. The width is on the right under "Shapes".
+Messer⇒Knife
+Formen mit einem geraden Schnitt teilen.⇒Split shapes with a straight cut.
+Freies Messer⇒Freehand knife
+Formen entlang einer freien Linie teilen.⇒Split shapes along a freehand line.
+Eine Kante im Bild grob nachfahren, die Linie schnappt darauf ein.⇒Roughly follow an edge in the image and the line snaps to it.
+Einzelne Steine per Klick setzen.⇒Place single stones by clicking.
+Aussehen übernehmen⇒Copy appearance
+Farbe und Linie eines angeklickten Objekts auf die Auswahl übertragen.⇒Transfer colour and line of a clicked object to the selection.
+Frei verzerren⇒Free distort
+Auswahl über ein Netz in Form ziehen. Enter übernimmt.⇒Pull the selection into shape using a mesh. Enter applies.
+Messen⇒Measure
+Abstand und Winkel zwischen zwei Stellen ablesen.⇒Read distance and angle between two spots.
+Ansicht schieben⇒Pan view
+Den sichtbaren Ausschnitt bewegen. Geht auch mit der Leertaste.⇒Move the visible area. Also works with the space bar.
+Plotter, Matte, Materialgröße, Passermarken und Raster.⇒Cutter, mat, material size, registration marks and grid.
+Füllung, Verlauf, Muster und Linienart.⇒Fill, gradient, pattern and line style.
+Schrift, Größe, Abstände und Text auf Pfad.⇒Font, size, spacing and text on path.
+Größe, Lage, Ausrichtung und platzsparendes Verschachteln.⇒Size, position, alignment and space-saving nesting.
+Formen verschweißen, abziehen, zerteilen und Punkte bearbeiten.⇒Weld, subtract and divide shapes and edit points.
+Versatz, Schatten, Warp, Strass, Puzzle und mehr.⇒Offset, shadow, warp, rhinestones, puzzle and more.
+Fotos und Grafiken in Schnittlinien umwandeln.⇒Turn photos and graphics into cut lines.
+Ebenen⇒Layers
+Objekte ordnen, ausblenden und sperren.⇒Sort, hide and lock objects.
+Eigene Entwürfe ablegen und wiederverwenden.⇒Store and reuse your own designs.
+Material wählen, Testschnitt machen und schneiden.⇒Choose material, make a test cut and cut.
+Leeren Entwurf in einem neuen Reiter beginnen.⇒Start an empty design in a new tab.
+Öffnen⇒Open
+Entwurf oder Grafikdatei öffnen.⇒Open a design or graphics file.
+Speichern⇒Save
+Entwurf auf dem Rechner sichern.⇒Save the design on your computer.
+Importieren⇒Import
+SVG, DXF, PDF, Bild oder Stickdatei in diesen Entwurf holen.⇒Bring an SVG, DXF, PDF, image or embroidery file into this design.
+Exportieren⇒Export
+Als SVG, PDF, PNG, JPEG, DXF oder HPGL ausgeben.⇒Output as SVG, PDF, PNG, JPEG, DXF or HPGL.
+Drucken⇒Print
+In Originalgröße drucken, auf Wunsch mit Passermarken.⇒Print at original size, with registration marks if you like.
+Rückgängig⇒Undo
+Den letzten Schritt zurücknehmen.⇒Take back the last step.
+Wiederholen⇒Redo
+Den zurückgenommenen Schritt wiederherstellen.⇒Restore the step you took back.
+Kopieren⇒Copy
+Auswahl in die Zwischenablage legen.⇒Put the selection on the clipboard.
+Inhalt der Zwischenablage einsetzen, auch Bilder und Text.⇒Insert the clipboard contents, including images and text.
+Duplizieren⇒Duplicate
+Eine Kopie der Auswahl daneben setzen.⇒Place a copy of the selection next to it.
+Ausgewählte Objekte entfernen.⇒Remove the selected objects.
+Entf⇒Del
+Gruppieren⇒Group
+Gruppe auflösen⇒Ungroup
+Eine Gruppe wieder in Einzelobjekte trennen.⇒Split a group into single objects again.
+Nach vorn⇒Bring to front
+Nach hinten⇒Send to back
+Einpassen⇒Fit
+Die ganze Seite im Fenster zeigen.⇒Show the whole page in the window.
+Setzt die Auswahl genau in die Mitte der Seite.⇒Puts the selection exactly in the middle of the page.
+Dreht und schiebt Objekte so, dass wenig Material übrig bleibt.⇒Rotates and moves objects so that little material is wasted.
+Macht aus Text eine Form mit bearbeitbaren Punkten.⇒Turns text into a shape with editable points.
+Macht jeden Buchstaben oder jedes Einzelteil zu einem eigenen Objekt.⇒Turns every letter or part into its own object.
+Aus einer dicken Linie wird eine schneidbare Fläche.⇒Turns a thick line into an area that can be cut.
+Verbindet Linienenden, die nah beieinanderliegen.⇒Joins line ends that are close together.
+Schneidet ein Bild auf die Form zu. Vorher Bild und Form auswählen.⇒Crops an image to the shape. Select image and shape first.
+Verbindet Anfang und Ende der Linie oder trennt sie.⇒Joins the start and end of the line or separates them.
+Wählt alle Objekte mit derselben Linienfarbe.⇒Selects all objects with the same line colour.
+Wählt alle Objekte mit derselben Füllung.⇒Selects all objects with the same fill.
+Neue Formen bekommen künftig dieses Aussehen.⇒New shapes will get this look from now on.
+Entfernt alle aus den Linealen gezogenen Hilfslinien.⇒Removes all guides dragged from the rulers.
+Zeigt alle Zeichen der Schrift, auch Zierformen.⇒Shows all characters of the font, including decorative forms.
+Nutzt eine TTF- oder OTF-Datei, ohne sie im System zu installieren.⇒Uses a TTF or OTF file without installing it in the system.
+Text und Linie zusammen auswählen, dann folgt der Text der Linie.⇒Select text and line together, then the text follows the line.
+Der Text steht wieder gerade.⇒The text is straight again.
+Die gewählte Form wird das eingetragene Zeichen deiner Schrift.⇒The selected shape becomes the entered character of your font.
+Speichert die zugewiesenen Zeichen als Schriftdatei.⇒Saves the assigned characters as a font file.
+Wandelt das Bild in Schnittlinien um. Das Bild bleibt erhalten.⇒Turns the image into cut lines. The image is kept.
+Zeichnet nach und entfernt gleichzeitig den Bildhintergrund.⇒Traces and removes the image background at the same time.
+Übernimmt Helligkeit, Kontrast, Sättigung und Filter.⇒Applies brightness, contrast, saturation and filter.
+Zeigt dein aufgelegtes Material als Hintergrund, um Formen genau zu platzieren.⇒Shows your loaded material as a background so you can place shapes precisely.
+Legt eine neue Ebene an.⇒Creates a new layer.
+Entfernt den gewählten Eintrag.⇒Removes the selected entry.
+Schützt die Ebene vor Änderungen. Noch einmal klicken hebt den Schutz auf.⇒Protects the layer from changes. Click again to remove the protection.
+Verschiebt die Auswahl auf diese Ebene.⇒Moves the selection to this layer.
+Das Objekt lässt sich nicht mehr anklicken oder verschieben.⇒The object can no longer be clicked or moved.
+Gibt alle gesperrten Objekte wieder frei.⇒Releases all locked objects.
+Legt einen Ordner für deine Entwürfe an.⇒Creates a folder for your designs.
+Speichert die Auswahl zum Wiederverwenden.⇒Saves the selection for reuse.
+Entfernt den Entwurf dauerhaft aus der Bibliothek.⇒Permanently removes the design from the library.
+Sucht Plotter an USB und Bluetooth.⇒Searches for cutters on USB and Bluetooth.
+Trägt einen gekoppelten Plotter von Hand ein.⇒Enters a paired cutter by hand.
+Dieselben Linien noch einmal, etwa erst Stift, dann Messer.⇒The same lines once more, for example pen first, then blade.
+Löscht die zusätzliche Aktion.⇒Deletes the additional action.
+Merkt sich Druck, Tempo, Tiefe und Durchgänge unter einem Namen.⇒Remembers force, speed, depth and passes under a name.
+Schneidet ein kleines Quadrat mit Dreieck, um die Einstellung zu prüfen.⇒Cuts a small square with a triangle to check the settings.
+Zeigt den Schneidweg am Bildschirm. Der Plotter bleibt aus.⇒Shows the cutting path on screen. The cutter stays idle.
+Prüft den Auftrag mit dir und schickt ihn dann an den Plotter.⇒Checks the job with you and then sends it to the cutter.
+Speichert den Schneidauftrag als Datei.⇒Saves the cutting job as a file.
+Übernimmt die Vorschau in den Entwurf.⇒Applies the preview to the design.
+Auswahl⇒Select
+Ändern⇒Modify
+Hilfen⇒Helpers
+&Datei⇒&File
+Zuletzt geöffnet⇒Recently opened
+Speichern unter …⇒Save as …
+Auswahl exportieren …⇒Export selection …
+Reiter schließen⇒Close tab
+Beenden⇒Quit
+&Bearbeiten⇒&Edit
+Alles auswählen⇒Select all
+Auswahl umkehren⇒Invert selection
+Gleiche Linienfarbe⇒Same line colour
+Gleiche Füllung⇒Same fill
+&Objekt⇒&Object
+&Effekte⇒E&ffects
+&Ansicht⇒&View
+Auswahl einpassen⇒Fit selection
+Vergrößern⇒Zoom in
+Verkleinern⇒Zoom out
+Dunkles Aussehen⇒Dark appearance
+Mausrad verschiebt statt zu zoomen⇒Mouse wheel scrolls instead of zooming
+Hinweise beim Überfahren⇒Hints on hover
+Einheit der Lineale⇒Ruler unit
+&Hilfe⇒&Help
+Kurzanleitung⇒Quick guide
+Über Plottinator⇒About Plottinator
+Datei⇒File
+Werkzeuge⇒Tools
+Gespeichert.⇒Saved.
+Füllungen über die Schnittkante hinaus drucken (Anschnitt in mm):⇒Print fills beyond the cut edge (bleed in mm):
+Es gibt {} nicht gespeicherte Entwürfe aus einer früheren Sitzung. Wiederherstellen?⇒There are {} unsaved designs from an earlier session. Restore them?
+Änderungen speichern?⇒Save changes?
+Da ist etwas schiefgegangen. Dein Entwurf wurde gesichert, du kannst weiterarbeiten.⇒Something went wrong. Your design has been backed up, you can keep working.
+Öffnen …⇒Open …
+Importieren …⇒Import …
+Exportieren …⇒Export …
+Drucken …⇒Print …
+Ausschneiden⇒Cut out
+An gleicher Stelle einfügen⇒Paste in place
+Verbundpfad erstellen⇒Create compound path
+Verbundpfad lösen⇒Release compound path
+Waagrecht spiegeln⇒Mirror horizontally
+Senkrecht spiegeln⇒Mirror vertically
+Seite einpassen⇒Fit page
+Millimeter⇒Millimetres
+Zentimeter⇒Centimetres
+Zoll⇒Inches
+{}: aufziehen. Umschalt hält das Seitenverhältnis, Alt zeichnet aus der Mitte.⇒{}: drag to draw. Shift keeps the proportions, Alt draws from the center.
+Nichts rückgängig zu machen.⇒Nothing to undo.
+Nichts zu wiederholen.⇒Nothing to redo.
+Entsperren⇒Unlock
+Angeordnet, belegte Länge {} mm. {} Objekte sind größer als die Seite.⇒Arranged, used length {} mm. {} objects are larger than the page.
+Angeordnet, belegte Länge {} mm.⇒Arranged, used length {} mm.
+Unbenannt⇒Untitled
+● {}⇒● {}
+{}  🔒⇒{}  🔒
+Rückgängig: {}⇒Undone: {}
+Wiederholt: {}⇒Redone: {}
+„{}“ lässt sich nicht öffnen.⇒"{}" cannot be opened.
+Welche Seite (1 bis {})?⇒Which page (1 to {})?
+Speichern nicht möglich:⇒Saving is not possible:
+Exportiert: {}⇒Exported: {}
+Bild einfügen⇒Paste image
+„{}“ lässt sich nicht lesen.⇒"{}" cannot be read.
+Entwurf.plott⇒Design.plott
+Wiederhergestellt⇒Restored
+Wiederh.⇒Redo
+Zurück⇒Undo
+Duplikat⇒Duplicate
+Text einfügen⇒Paste text
+Datei konnte nicht geschrieben werden.⇒The file could not be written.
+Reihenfolge⇒Order
+Verschachteln: {} von {}⇒Nesting: {} of {}
+Spiegeln⇒Mirror
+Unbekanntes Exportformat: {}⇒Unknown export format: {}
+Freistellen⇒Crop
+Bitte ein Bild und eine geschlossene Form auswählen.⇒Please select an image and a closed shape.
+Dafür werden mindestens zwei Formen gebraucht.⇒This needs at least two shapes.
+Das Ergebnis wäre leer, nichts geändert.⇒The result would be empty, nothing changed.
+Linienfläche⇒Line area
+Sprache⇒Language
+Schaltet die Oberfläche zwischen Deutsch und Englisch um.⇒Switches the interface between German and English.
+Bitte erst den laufenden Schneidauftrag beenden, dann die Sprache wechseln.⇒Please finish the running cutting job before switching the language.
+Alle unterstützten Dateien ({});;Plottinator ({});;Vektor ({});;Bilder ({});;Stickdateien ({})⇒All supported files ({});;Plottinator ({});;Vector ({});;Images ({});;Embroidery files ({})
+Plottinator deinstallieren⇒Uninstall Plottinator
+Plottinator deinstallieren …⇒Uninstall Plottinator …
+Plottinator wird vollständig von diesem Rechner entfernt. Dafür wird dein Passwort abgefragt.⇒Plottinator will be completely removed from this computer. You will be asked for your password.
+Auch meine Einstellungen und die Bibliothek löschen⇒Also delete my settings and library
+Entwürfe, die du selbst gespeichert hast, bleiben in jedem Fall erhalten.⇒Designs you saved yourself are always kept.
+Deinstallieren⇒Uninstall
+Plottinator ist auf diesem Rechner nicht als Paket installiert und kann deshalb nicht von hier aus entfernt werden.⇒Plottinator is not installed as a package on this computer and therefore cannot be removed from here.
+Die Passwortabfrage fehlt auf diesem System. Bitte im Terminal ausführen:⇒The password prompt is missing on this system. Please run in a terminal:
+Plottinator wird entfernt ...⇒Removing Plottinator ...
+Abgebrochen, Plottinator ist weiterhin installiert.⇒Cancelled, Plottinator is still installed.
+Das Entfernen hat nicht geklappt:⇒Removal failed:
+Plottinator wurde entfernt.⇒Plottinator has been removed.
+Bitte erst den laufenden Schneidauftrag beenden.⇒Please finish the running cutting job first.
+AppImage einrichten …⇒Set up AppImage …
+Plottinator auf diesem Rechner einrichten?⇒Set up Plottinator on this computer?
+Es wird ins Startmenü eingetragen und der USB-Zugriff auf den Plotter freigeschaltet. Dafür wird dein Passwort abgefragt.⇒It will be added to the start menu and USB access to the cutter will be enabled. You will be asked for your password.
+Fertig eingerichtet. Bitte den Plotter einmal aus- und wieder einstecken.⇒Setup complete. Please unplug the cutter and plug it in again.
+Der Startmenü-Eintrag ist angelegt, der USB-Zugriff wurde aber nicht freigeschaltet. Bluetooth funktioniert trotzdem.⇒The start menu entry was created, but USB access was not enabled. Bluetooth still works.
+Gelöscht werden diese AppImage-Datei, der Startmenü-Eintrag und die USB-Zugriffsregel. Für die Regel wird dein Passwort abgefragt.⇒This AppImage file, the start menu entry and the USB access rule will be deleted. You will be asked for your password for the rule.
+Das konnte nicht entfernt werden:⇒This could not be removed:
+Windows hat für diesen Plotter keinen passenden Treiber geladen. Bitte den Plotter aus- und wieder einstecken und Silhouette Studio schließen.⇒Windows has not loaded a suitable driver for this cutter. Please unplug the cutter, plug it in again and close Silhouette Studio.
+Der USB-Zugriff ist noch nicht freigeschaltet. Bitte einmal „Hilfe → AppImage einrichten“ wählen und den Plotter danach neu einstecken.⇒USB access is not enabled yet. Please choose "Help → Set up AppImage" once and then plug the cutter in again.
+Öffnet PayPal im Browser. Danke für deine Unterstützung!⇒Opens PayPal in your browser. Thank you for your support!
+Der Browser ließ sich nicht öffnen. Hier ist die Adresse zum Kopieren:⇒The browser could not be opened. Here is the address to copy:
+Nach Updates suchen …⇒Check for updates …
+Update {} verfügbar⇒Update {} available
+Zeigt, was neu ist. Installiert wird erst, wenn du zustimmst.⇒Shows what is new. Nothing is installed until you agree.
+Updates⇒Updates
+Die Verbindung zu GitHub ist nicht sicher und wurde abgebrochen.⇒The connection to GitHub is not secure and was cancelled.
+Bei diesem GitHub-Projekt gibt es noch keine Veröffentlichung.⇒This GitHub project has no release yet.
+GitHub nimmt gerade keine weiteren Anfragen an. Bitte später noch einmal versuchen.⇒GitHub is not accepting more requests right now. Please try again later.
+GitHub meldet einen Fehler ({}).⇒GitHub reports an error ({}).
+GitHub ist nicht erreichbar. Besteht eine Internetverbindung?⇒GitHub cannot be reached. Is there an internet connection?
+Die Veröffentlichung auf GitHub hat keine lesbare Versionsnummer.⇒The release on GitHub has no readable version number.
+Zu dieser Datei fehlt auf GitHub die Prüfsumme. Bitte das Paket von Hand herunterladen.⇒GitHub has no checksum for this file. Please download the package manually.
+In den Ordner des AppImage kann nicht geschrieben werden.⇒The folder of the AppImage is not writable.
+Die Datei ist unerwartet groß.⇒The file is unexpectedly large.
+Die geladene Datei ist beschädigt oder verändert und wurde verworfen.⇒The downloaded file is damaged or altered and was discarded.
+Das Update ließ sich nicht installieren:⇒The update could not be installed:
+Installiert ist Plottinator {}.⇒Plottinator {} is installed.
+GitHub-Projekt, aus dem die Updates kommen. Bitte nur eine Adresse eintragen, der du vertraust:⇒GitHub project that provides the updates. Please only enter an address you trust:
+Beim Start automatisch nach Updates suchen⇒Check for updates automatically at startup
+Auf GitHub ansehen⇒View on GitHub
+Jetzt suchen⇒Check now
+Bitte die Adresse eines GitHub-Projekts eintragen, zum Beispiel github.com/NAME/plottinator.⇒Please enter the address of a GitHub project, for example github.com/NAME/plottinator.
+GitHub wird gefragt ...⇒Asking GitHub ...
+Plottinator {} ist aktuell.⇒Plottinator {} is up to date.
+Plottinator {} ist da, installiert ist {}.⇒Plottinator {} is available, {} is installed.
+Für diese Installation gibt es kein passendes Paket. Bitte auf GitHub nachsehen.⇒There is no matching package for this installation. Please check GitHub.
+Jetzt aktualisieren⇒Update now
+Update wird geladen ...⇒Downloading update ...
+Update wird installiert ...⇒Installing update ...
+Das Update wurde nicht installiert, weil noch Entwürfe offen sind.⇒The update was not installed because designs are still open.
+Abgebrochen, es wurde nichts verändert.⇒Cancelled, nothing was changed.
+Plottinator {} ist installiert und läuft nach einem Neustart des Programms.⇒Plottinator {} is installed and will run after restarting the program.
+Später⇒Later
+Jetzt neu starten⇒Restart now

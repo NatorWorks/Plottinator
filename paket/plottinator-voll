@@ -1,0 +1,40 @@
+#!/bin/sh
+# Startet Plottinator unter X11 und Wayland. Scheitert der erste Versuch, folgen abgesicherte Versuche.
+D=/opt/plottinator
+export PATH="$D/bin:$PATH" PYTHONDONTWRITEBYTECODE=1
+unset PYTHONHOME PYTHONPATH PYTHONSTARTUP QT_PLUGIN_PATH QT_QPA_PLATFORM_PLUGIN_PATH QT_QPA_PLATFORMTHEME QT_STYLE_OVERRIDE LD_LIBRARY_PATH
+case "$1" in
+  --x11) export QT_QPA_PLATFORM=xcb; shift ;;
+  --wayland) export QT_QPA_PLATFORM=wayland; shift ;;
+esac
+L="${XDG_CACHE_HOME:-$HOME/.cache}/plottinator"; mkdir -p "$L" 2>/dev/null || L=$(mktemp -d)
+P="$L/start.log"; M="$L/gestartet.$$"; export PLOTTINATOR_MARKE="$M"
+los() { "$D/python/bin/python3.12" -P -s -m plottinator "$@" 2>>"$P"; }     # -P: keine fremden Dateien aus dem aktuellen Ordner laden
+ok() { [ -e "$M" ]; }
+{ date; . /etc/os-release 2>/dev/null; echo "$PRETTY_NAME, $(uname -m), Sitzung ${XDG_SESSION_TYPE:-?}/${XDG_CURRENT_DESKTOP:-?}, DISPLAY=$DISPLAY WAYLAND_DISPLAY=$WAYLAND_DISPLAY QT_QPA_PLATFORM=$QT_QPA_PLATFORM"; } >"$P" 2>/dev/null
+los "$@"; R=$?
+if ! ok && [ $R -ne 0 ]; then
+  export QT_XCB_GL_INTEGRATION=none QT_IM_MODULE=compose QT_ACCESSIBILITY=0
+  for V in "${DISPLAY:+xcb}" "${WAYLAND_DISPLAY:+wayland}"; do
+    [ -n "$V" ] || continue
+    echo "Ende $R, neuer Versuch mit $V" >>"$P"
+    QT_QPA_PLATFORM=$V; export QT_QPA_PLATFORM
+    los "$@"; R=$?
+    if ok || [ $R -eq 0 ]; then break; fi
+  done
+fi
+if ! ok && [ $R -ne 0 ]; then
+  echo "Ende $R" >>"$P"; cat "$P" >&2
+  T="Plottinator konnte nicht gestartet werden.
+Plottinator could not be started.
+
+$(tail -n 6 "$P")
+
+$P"
+  if command -v zenity >/dev/null 2>&1; then zenity --error --no-markup --title=Plottinator --width=560 --text="$T" 2>/dev/null
+  elif command -v kdialog >/dev/null 2>&1; then kdialog --title Plottinator --error "$T"
+  elif command -v xmessage >/dev/null 2>&1; then xmessage -center "$T"
+  elif command -v notify-send >/dev/null 2>&1; then notify-send Plottinator "$T"; fi
+fi
+rm -f "$M"
+exit $R

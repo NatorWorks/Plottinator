@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.plottinator</id>
+  <name>Plottinator</name>
+  <summary>Create designs and cut them with a vinyl cutter</summary>
+  <summary xml:lang="de">Entwürfe gestalten und mit dem Schneideplotter schneiden</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.plottinator"><name>Plottinator-Projekt</name></developer>
+  <description>
+    <p>Vector drawing, text, tracing, effects, print and cut, and direct control of common hobby vinyl cutters.</p>
+    <p xml:lang="de">Vektorzeichnen, Text, Nachzeichnen, Effekte, Drucken und Schneiden sowie die direkte Ansteuerung gängiger Hobby-Schneideplotter.</p>
+  </description>
+  <launchable type="desktop-id">plottinator.desktop</launchable>
+  <icon type="stock">plottinator</icon>
+  <provides><binary>plottinator</binary></provides>
+  <categories><category>Graphics</category><category>VectorGraphics</category></categories>
+  <keywords><keyword>plotter</keyword><keyword>cutter</keyword><keyword>vinyl</keyword><keyword>cameo</keyword></keywords>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.0" date="2026-12-27"/><release version="0.5.0" date="2026-12-25"/><release version="0.4.1" date="2026-12-25"/><release version="0.4.0" date="2026-12-24"/><release version="0.3.2" date="2026-12-24"/><release version="0.3.1" date="2026-12-24"/><release version="0.3.0" date="2026-12-24"/></releases>
+</component>

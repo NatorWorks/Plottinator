@@ -1,0 +1,28 @@
+PLOTTINATOR - WAS SICH GEÄNDERT HAT
+Neueste Version zuerst.
+
+Version 1.0 (27.12.2026)
+- Erste Hauptversion. Funktionen wie in 0.5.0.
+- Vollständige Liste aller fremden Bestandteile mit Lizenzen. Ihre Quelltexte gibt es auf der Projektseite.
+
+Version 0.5.0 (25.12.2026)
+- Neu: Updates von GitHub suchen, prüfen und installieren.
+
+Version 0.4.1 (25.12.2026)
+- Neu: Knopf "Buy me a Coffee".
+- Behoben: Das Fenster war auf kleinen Bildschirmen unten abgeschnitten.
+
+Version 0.4.0 (24.12.2026)
+- Neu: AppImage und Installer für Windows 10 und 11.
+
+Version 0.3.2 (24.12.2026)
+- "Über Plottinator" nennt den Urheber.
+
+Version 0.3.1 (24.12.2026)
+- Behoben: Plottinator startete auf Linux Mint nicht.
+- Neu: X11 und Wayland, mit automatischem Wechsel, falls eines nicht funktioniert.
+
+Version 0.3.0 (24.12.2026)
+- Neuer Name Plottinator (vorher CutOut und Plotterling).
+- Neu: Umschalter Deutsch/Englisch, Deinstallation aus dem Programm.
+- Behoben: Plottinator fehlte im Softwaremanager.

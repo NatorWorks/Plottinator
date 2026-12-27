@@ -1,0 +1,50 @@
+FREMDE BESTANDTEILE IN DEN PLOTTINATOR-PAKETEN / THIRD-PARTY COMPONENTS
+Alles unverändert übernommen oder aus dem unveränderten Originalquelltext übersetzt.
+Used unmodified, or compiled from unmodified upstream sources.
+
+Quelltexte / Source code
+Die Quelltexte aller Teile mit (Q) stehen kostenlos auf der Projektseite von Plottinator unter „Releases“,
+Eintrag „quelltexte-1“, Datei Plottinator-Fremdquelltexte-1.tar.
+The source code of all parts marked (Q) is available free of charge on the Plottinator project page under
+"Releases", entry "quelltexte-1", file Plottinator-Fremdquelltexte-1.tar.
+
+GPL, AGPL, LGPL, MPL
+(Q) PyQt6 6.7.1                    GPL 3                   https://www.riverbankcomputing.com/software/pyqt/
+(Q) Ghostscript 10.04.0            AGPL 3                  https://ghostscript.com
+(Q) PyMuPDF 1.24.14, MuPDF 1.24.11 AGPL 3                  https://github.com/pymupdf/PyMuPDF
+(Q) potrace 1.16                   GPL 2 oder neuer        https://potrace.sourceforge.net
+(Q) Qt 6.7.3 (qtbase, qtsvg, qtwayland)  LGPL 3            https://www.qt.io
+(Q) GEOS 3.11.4                    LGPL 2.1 oder neuer     https://libgeos.org
+(Q) libusb 1.0.30                  LGPL 2.1 oder neuer     https://libusb.info
+(Q) libquadmath (GCC 8)            LGPL 2.1 oder neuer     https://gcc.gnu.org
+(Q) libgfortran (GCC 8)            GPL 3 mit GCC-Ausnahme  https://gcc.gnu.org
+(Q) libfuse 3.15.0 (nur AppImage)  LGPL 2.1                https://github.com/libfuse/libfuse
+    certifi                        MPL 2.0, liegt im Quelltext bei  https://github.com/certifi/python-certifi
+
+Freizügige Lizenzen / Permissive licenses
+    Python 3.12                    PSF                     https://github.com/astral-sh/python-build-standalone
+(Q) PyQt6-sip 13.8.0               SIP                     https://github.com/Python-SIP/sip
+    Shapely 2.0.6                  BSD-3-Clause            https://github.com/shapely/shapely
+    NumPy 2.2.6 mit OpenBLAS       BSD-3-Clause            https://numpy.org
+    Pillow 11.3.0                  MIT-CMU                 https://python-pillow.github.io
+    fontTools 4.69.1               MIT                     https://github.com/fonttools/fonttools
+    bleak 3.1.0, dbus-fast 5.2.0   MIT                     https://github.com/hbldh/bleak
+    PyUSB 1.3.1                    BSD-3-Clause            https://github.com/pyusb/pyusb
+    libusb-package, importlib-resources  Apache 2.0        https://github.com/pyocd/libusb-package
+    svgelements, pyembroidery, Hershey-Fonts  MIT          https://github.com/meerk40t, https://github.com/EmbroidePy, https://github.com/apshu/HersheyFonts
+(Q) libxkbcommon 1.6.0, xcb-util-cursor 0.1.4  MIT         https://xkbcommon.org, https://xcb.freedesktop.org
+    weitere XCB-Bibliotheken       MIT                     https://xcb.freedesktop.org
+    AppImage-Laufzeit (nur AppImage)  MIT                  https://github.com/AppImage/type2-runtime
+    PyWinRT (nur Windows)          MIT                     https://github.com/pywinrt/pywinrt
+    NSIS-Installer (nur Windows)   zlib                    https://nsis.sourceforge.io
+
+Schriften / Fonts
+    Inter                          OFL 1.1                 https://github.com/rsms/inter
+    DejaVu                         Bitstream Vera          https://dejavu-fonts.github.io
+    Die Hershey-Schriften wurden von Dr. A. V. Hershey am U.S. National Bureau of Standards geschaffen.
+
+Nicht frei / Not free software
+    Microsoft Visual C++ Runtime (nur Windows: msvcp140*.dll, vcruntime140*.dll), Weitergabe nach den Bedingungen von Microsoft
+
+Die Lizenztexte liegen in diesem Ordner und bei den einzelnen Bestandteilen im Programmordner.
+The license texts are in this folder and next to each component in the program folder.

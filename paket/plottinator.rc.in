@@ -1,0 +1,16 @@
+#include <windows.h>
+1 ICON "plottinator.ico"
+1 24 "plottinator.manifest"
+1 VERSIONINFO
+FILEVERSION @K@,0
+PRODUCTVERSION @K@,0
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "040704B0" BEGIN
+  VALUE "FileDescription", "Plottinator"
+  VALUE "ProductName", "Plottinator"
+  VALUE "FileVersion", "@V@"
+  VALUE "ProductVersion", "@V@"
+  VALUE "LegalCopyright", "© 2026 Sascha Pape"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x407, 1200 END
+END
