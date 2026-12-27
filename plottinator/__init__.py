@@ -2,7 +2,7 @@
 import os
 import sys
 
-__version__ = "1.0"
+__version__ = "1.0.1"
 APP = "Plottinator"
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "vendor"))
 

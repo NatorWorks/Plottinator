@@ -1,5 +1,5 @@
 Name: plottinator
-Version: 1.0
+Version: 1.0.1
 Release: 1
 Summary: Entwürfe gestalten und mit dem Schneideplotter schneiden
 License: GPL-3.0-or-later AND MIT

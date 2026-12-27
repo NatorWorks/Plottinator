@@ -99,6 +99,7 @@ QSlider::groove:horizontal { height: 4px; border-radius: 2px; background: %(ln)s
 QSlider::sub-page:horizontal { background: %(ac)s; border-radius: 2px; }
 QSlider::handle:horizontal { width: 14px; height: 14px; margin: -6px 0; border-radius: 8px; background: %(card)s; border: 2px solid %(ac)s; }
 QMenuBar { background: %(card)s; padding: 2px 6px; }
+QWidget#appname, QWidget#appname QLabel { background: transparent; font-weight: 600; }
 QMenuBar::item { padding: 5px 10px; border-radius: 6px; background: transparent; }
 QMenuBar::item:selected { background: %(hov)s; }
 QMenu { background: %(card)s; border: 1px solid %(ln)s; padding: 5px; }
@@ -250,6 +251,17 @@ class Window(QMainWindow):
 
     def build_actions(self):
         m, A, d = self.menuBar(), self.act, lambda n: (lambda: self.do(n))
+        # Symbol und Name links neben dem Menü
+        w = QWidget(m)
+        w.setObjectName("appname")
+        row = QHBoxLayout(w)
+        row.setContentsMargins(6, 0, 8, 0)
+        row.setSpacing(7)
+        logo = QLabel()
+        logo.setPixmap(QIcon(os.path.join(os.path.dirname(__file__), "plottinator.svg")).pixmap(QSize(20, 20), self.devicePixelRatioF()))
+        row.addWidget(logo)
+        row.addWidget(QLabel(APP))
+        m.setCornerWidget(w, Qt.Corner.TopLeftCorner)
         f = m.addMenu("&Datei")
         top = [A(f, "Neu", lambda: self.add_doc(Doc()), "Ctrl+N", "new"), A(f, "Öffnen …", self.open, "Ctrl+O", "open")]
         self.recent = f.addMenu("Zuletzt geöffnet")
@@ -487,7 +499,7 @@ class Window(QMainWindow):
             new.update_found(self.upd)
         app = QApplication.instance()
         app.fenster = new
-        new.show()
+        new.showMaximized() if self.isMaximized() else new.show()
         self.hints.stop()
         self.auto.stop()
         self.switching = True
@@ -1194,7 +1206,7 @@ def main():
     sys.excepthook = hook
     w = app.fenster
     app.aboutToQuit.connect(lambda: app.fenster.hints.stop())
-    w.show()
+    w.showMaximized()
     QTimer.singleShot(0, started)
     w.recover()
     if appimage.ACTIVE and not w.cfg.get("appimage"):

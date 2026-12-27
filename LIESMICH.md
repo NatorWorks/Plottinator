@@ -1,10 +1,10 @@
 # Plottinator
 Freies Gestaltungs- und Schneideprogramm für Schneideplotter unter Linux und Windows (GPL 3 oder neuer). © 2026 Sascha Pape
 
-- Debian, Mint, Ubuntu: `sudo apt install ./plottinator_1.0_Debian-Mint_komplett.deb`
-- Fedora: `sudo dnf install ./plottinator-1.0_Fedora_komplett.rpm`
-- Andere Linux-Systeme: `chmod +x Plottinator-1.0-x86_64.AppImage`, dann doppelklicken
-- Windows 10 und 11 (64 Bit): `Plottinator-1.0-Windows-Setup.exe`
+- Debian, Mint, Ubuntu: `sudo apt install ./plottinator_1.0.1_Debian-Mint_komplett.deb`
+- Fedora: `sudo dnf install ./plottinator-1.0.1_Fedora_komplett.rpm`
+- Andere Linux-Systeme: `chmod +x Plottinator-1.0.1-x86_64.AppImage`, dann doppelklicken
+- Windows 10 und 11 (64 Bit): `Plottinator-1.0.1-Windows-Setup.exe`
 - Aus dem Quelltext: `python3 -m plottinator`
 
 Bauen: `paket/bauen_voll.sh`, danach `paket/bauen_appimage.sh`; Windows-Installer mit `paket/bauen_windows.sh`; schlanke Pakete mit `paket/bauen.sh`.

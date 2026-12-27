@@ -1,6 +1,11 @@
 PLOTTINATOR - WAS SICH GEÄNDERT HAT
 Neueste Version zuerst.
 
+Version 1.0.1 (27.12.2026)
+- Oben links im Fenster stehen jetzt das Programmsymbol und der Name.
+- Das Fenster startet jetzt maximiert.
+- Bei der Installation entsteht eine Verknüpfung auf dem Schreibtisch.
+
 Version 1.0 (27.12.2026)
 - Erste Hauptversion. Funktionen wie in 0.5.0.
 - Vollständige Liste aller fremden Bestandteile mit Lizenzen. Ihre Quelltexte gibt es auf der Projektseite.

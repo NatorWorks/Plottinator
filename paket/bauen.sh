@@ -2,7 +2,7 @@
 # Baut .deb und .rpm nach dist/
 set -e
 cd "$(dirname "$0")/.."
-V=1.0; R=$(mktemp -d); mkdir -p dist
+V=1.0.1; R=$(mktemp -d); mkdir -p dist
 chmod 755 "$R"
 D=$R/usr
 install -d $D/bin $D/share/plottinator $D/share/applications $D/share/icons/hicolor/scalable/apps $D/share/mime/packages $D/share/metainfo $D/lib/udev/rules.d $D/share/doc/plottinator
@@ -19,7 +19,8 @@ cp LICENSE $D/share/doc/plottinator/copyright
 chmod -R u=rwX,go=rX $R
 # RPM zuerst, dann DEBIAN-Ordner ergänzen
 if command -v rpmbuild >/dev/null; then
-rpmbuild -bb --quiet --define "_rpmdir $PWD/dist" --define "_rpmfilename %%{NAME}-%%{VERSION}-%%{RELEASE}.%%{ARCH}.rpm" --define "quelle $R" --define "__os_install_post %{nil}" --define "_build_id_links none" paket/plottinator.spec
+sed -e '/^%post$/r paket/schreibtisch.sh' -e '/^%postun$/r paket/schreibtisch.sh' paket/plottinator.spec > /tmp/v.spec
+  rpmbuild -bb --quiet --define "_rpmdir $PWD/dist" --define "_rpmfilename %%{NAME}-%%{VERSION}-%%{RELEASE}.%%{ARCH}.rpm" --define "quelle $R" --define "__os_install_post %{nil}" --define "_build_id_links none" /tmp/v.spec
 fi
 mkdir $R/DEBIAN
 cat > $R/DEBIAN/control <<X
@@ -40,6 +41,7 @@ Description: Entwürfe gestalten und mit dem Schneideplotter schneiden
  und direkte Ansteuerung gängiger Hobby-Schneideplotter.
 X
 install -m755 paket/postinst paket/postrm $R/DEBIAN/
+sed -i '1r paket/schreibtisch.sh' $R/DEBIAN/postinst $R/DEBIAN/postrm  # Symbol auf dem Schreibtisch
 cat > $R/DEBIAN/prerm <<'X'
 #!/bin/sh
 set -e

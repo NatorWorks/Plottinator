@@ -2,7 +2,7 @@
 # Komplettpakete ohne Nachladen. Erwartet die Bausteine in $1 (pybase, site, bin, xl, libxcb-cursor.so.0).
 set -e
 S=$(readlink -f "$1"); cd "$(dirname "$0")/.."; PROJ=$PWD
-V=1.0; R=$(mktemp -d); chmod 755 $R; O=$R/opt/plottinator; mkdir -p dist $O/bin
+V=1.0.1; R=$(mktemp -d); chmod 755 $R; O=$R/opt/plottinator; mkdir -p dist $O/bin
 cp -a "$(ls -d $S/pybase/cpython-3.12.*-linux-x86_64-gnu | head -1)" $O/python
 PL=$O/python/lib/python3.12
 rm -rf $O/python/{include,share} $O/python/lib/{pkgconfig,itcl*,tcl*,tk*,thread*,libtcl*,libtk*} $PL/{test,tkinter,idlelib,lib2to3,ensurepip,turtledemo,config-3.12*} $PL/lib-dynload/_tkinter*
@@ -45,7 +45,7 @@ install -m644 LICENSE LIESMICH.md AENDERUNGEN.txt paket/QUELLEN.txt lizenzen/*.t
 cp LICENSE $L/copyright; cp $S/b2/ghostscript-*/doc/COPYING $L/AGPL-3.txt; cp /usr/share/common-licenses/LGPL-3 /usr/share/common-licenses/LGPL-2.1 $L/
 cp /usr/share/doc/fonts-dejavu-core/copyright $L/DejaVu.txt; cp $S/xl/usr/share/doc/libxcb-cursor0/copyright $L/xcb.txt; cp $S/xl/usr/share/doc/libxkbcommon0/copyright $L/xkbcommon.txt
 chmod -R u=rwX,go=rX $R; chown -R 0:0 $R
-sed "s/^Version:.*/Version: $V/" paket/plottinator-voll.spec > /tmp/v.spec
+sed -e "s/^Version:.*/Version: $V/" -e '/^%post$/r paket/schreibtisch.sh' -e '/^%postun$/r paket/schreibtisch.sh' paket/plottinator-voll.spec > /tmp/v.spec
 rpmbuild -bb --quiet --target x86_64 --define "_rpmdir $PWD/dist" --define "_rpmfilename plottinator-${V}_Fedora_komplett.rpm" --define "quelle $R" --define "__os_install_post %{nil}" --define "_build_id_links none" --define "debug_package %{nil}" --define "_binary_payload w6.xzdio" /tmp/v.spec
 mkdir $R/DEBIAN
 cat > $R/DEBIAN/control <<X
@@ -65,5 +65,6 @@ Description: Entwürfe gestalten und mit dem Schneideplotter schneiden (Komplett
  Python, Qt und alle Hilfsprogramme sind enthalten.
 X
 install -m755 paket/postinst paket/postrm $R/DEBIAN/
+sed -i '1r paket/schreibtisch.sh' $R/DEBIAN/postinst $R/DEBIAN/postrm  # Symbol auf dem Schreibtisch
 dpkg-deb --root-owner-group -Zxz -z6 -b $R dist/plottinator_${V}_Debian-Mint_komplett.deb
 du -sh $O $O/*; rm -r "$R"
